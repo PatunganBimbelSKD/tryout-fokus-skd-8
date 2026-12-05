@@ -489,381 +489,106 @@
       }
     }
 
-    /* ==================== TRUE GLASSMORPHISM (FROSTED GLASS EFFECT) UPGRADE ==================== */
+    /* ==================== ULTRA-FAST 60FPS 3D BEVELED FROSTED GLASS (RED-WHITE DOMINANT WHITE) ==================== */
     body {
-      background: linear-gradient(135deg, #FFF5F5 0%, #F8FAFC 42%, #FFF7ED 72%, #ECFDF5 100%) !important;
-      background-attachment: fixed !important;
+      background: #FFFFFF !important;
+      background-attachment: scroll !important;
     }
     .ambient-mesh-bg {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 0 !important;
+      pointer-events: none !important;
+      contain: strict;
       background:
-        radial-gradient(ellipse 55% 45% at 10% 12%, rgba(239, 68, 68, 0.19) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 45% at 90% 15%, rgba(251, 146, 60, 0.16) 0%, transparent 65%),
-        radial-gradient(ellipse 55% 50% at 80% 88%, rgba(16, 185, 129, 0.16) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 45% at 15% 85%, rgba(244, 63, 94, 0.14) 0%, transparent 65%) !important;
-    }
-    .card-elevated {
-      background: rgba(255, 255, 255, 0.72) !important;
-      backdrop-filter: blur(22px) saturate(185%) !important;
-      -webkit-backdrop-filter: blur(22px) saturate(185%) !important;
-      border: 1px solid rgba(255, 255, 255, 0.78) !important;
-      box-shadow:
-        0 14px 38px -12px rgba(198, 40, 40, 0.11),
-        0 4px 16px -4px rgba(15, 23, 42, 0.05),
-        inset 0 1px 1px rgba(255, 255, 255, 0.92) !important;
-    }
-    header.sticky, .glass-surface {
-      background: rgba(255, 255, 255, 0.68) !important;
-      backdrop-filter: blur(24px) saturate(190%) !important;
-      -webkit-backdrop-filter: blur(24px) saturate(190%) !important;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.75) !important;
-      box-shadow: 0 4px 24px -8px rgba(15, 23, 42, 0.06), inset 0 -1px 0 rgba(255, 255, 255, 0.6) !important;
-    }
-    .skd-clock-card {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.68) 0%, rgba(254, 242, 242, 0.62) 55%, rgba(255, 255, 255, 0.74) 100%) !important;
-      backdrop-filter: blur(22px) saturate(185%) !important;
-      -webkit-backdrop-filter: blur(22px) saturate(185%) !important;
-      border: 1px solid rgba(255, 255, 255, 0.82) !important;
-      box-shadow: 0 14px 36px -12px rgba(198, 40, 40, 0.12), inset 0 1px 1px rgba(255, 255, 255, 0.95) !important;
-    }
-    .pemb-exp-card {
-      background: rgba(255, 255, 255, 0.78) !important;
-      backdrop-filter: blur(16px) saturate(170%);
-      -webkit-backdrop-filter: blur(16px) saturate(170%);
-    }
-    /* Graceful lightweight frosted glass on low-end ("device kentang") hardware */
-    .perf-lite .card-elevated,
-    .perf-lite header.sticky,
-    .perf-lite .glass-surface,
-    .perf-lite .skd-clock-card {
-      backdrop-filter: blur(8px) !important;
-      -webkit-backdrop-filter: blur(8px) !important;
-      background: rgba(255, 255, 255, 0.88) !important;
-    }
-40% { transform: scale(1); opacity: 1; }
-    }
-
-    /* ==================== SCULPTURAL 3D FROSTED GLASSMORPHISM (TEMANASN EDITION) ==================== */
-    body {
-      background: linear-gradient(145deg, #F4F5F8 0%, #FDF2F2 48%, #F1F5F9 100%) !important;
-      background-attachment: fixed !important;
-    }
-    .glass-sculpture-orb {
-      position: fixed;
-      border-radius: 9999px;
-      pointer-events: none;
-      will-change: transform;
-    }
-    /* Glossy 3D TemanASN Crimson Sphere (Top Right, refracting behind glass) */
-    .sculpture-crimson {
-      width: 340px;
-      height: 340px;
-      top: -60px;
-      right: -50px;
-      background: radial-gradient(circle at 32% 28%, #FFCDD2 0%, #EF5350 28%, #C62828 62%, #7F1D1D 100%);
-      box-shadow: inset -18px -22px 44px rgba(69, 10, 10, 0.55), inset 16px 16px 32px rgba(255, 255, 255, 0.52), 0 30px 70px -10px rgba(198, 40, 40, 0.38);
-      animation: orbDriftA 14s ease-in-out infinite;
-    }
-    /* Glossy 3D Pearl-Rose Sweeping Torus Ring (Bottom Right, like Glassmorphism mockup) */
-    .sculpture-torus {
-      position: fixed;
-      width: 420px;
-      height: 420px;
-      bottom: -140px;
-      right: 4%;
-      border-radius: 9999px;
-      border: 44px solid transparent;
-      background:
-        linear-gradient(#F8FAFC, #F8FAFC) padding-box,
-        conic-gradient(from 135deg, #FFFFFF 0deg, #FCA5A5 75deg, #C62828 165deg, #7F1D1D 240deg, #E2E8F0 315deg, #FFFFFF 360deg) border-box;
-      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 46px), #000 calc(100% - 45px));
-      mask: radial-gradient(farthest-side, transparent calc(100% - 46px), #000 calc(100% - 45px));
-      box-shadow: 0 28px 65px -12px rgba(198, 40, 40, 0.28);
-      pointer-events: none;
-      opacity: 0.92;
-      animation: orbDriftB 18s ease-in-out infinite;
-    }
-    /* Glossy 3D Deep Korpri-Slate & Silver Sphere (Mid Left) */
-    .sculpture-slate {
-      width: 240px;
-      height: 240px;
-      bottom: 12%;
-      left: -70px;
-      background: radial-gradient(circle at 30% 25%, #FFFFFF 0%, #CBD5E1 26%, #475569 65%, #0F172A 100%);
-      box-shadow: inset -14px -18px 34px rgba(15, 23, 42, 0.65), inset 14px 14px 28px rgba(255, 255, 255, 0.65), 0 24px 60px -10px rgba(15, 23, 42, 0.25);
-      animation: orbDriftB 16s ease-in-out infinite reverse;
-    }
-    /* Small Accent Floating Specular Marble (Right Edge) */
-    .sculpture-mini {
-      width: 92px;
-      height: 92px;
-      top: 48%;
-      right: 2.5%;
-      background: radial-gradient(circle at 30% 28%, #FFFFFF 0%, #FECACA 32%, #C62828 74%, #450A0A 100%);
-      box-shadow: inset -6px -8px 14px rgba(69, 10, 10, 0.5), inset 6px 6px 12px rgba(255, 255, 255, 0.7), 0 14px 30px -6px rgba(198, 40, 40, 0.35);
-      animation: orbDriftA 11s ease-in-out infinite;
-    }
-    @keyframes orbDriftA {
-      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
-      50% { transform: translate3d(-14px, 18px, 0) scale(1.03); }
-    }
-    @keyframes orbDriftB {
-      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
-      50% { transform: translate3d(16px, -14px, 0) rotate(6deg); }
-    }
-    /* Authentic Frosted Acrylic Glass Panels with Micro-Grain */
-    .glass-window-shell {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.48) 55%, rgba(254, 242, 242, 0.56) 100%) !important;
-      backdrop-filter: blur(28px) saturate(195%) !important;
-      -webkit-backdrop-filter: blur(28px) saturate(195%) !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.82) !important;
-      box-shadow:
-        0 30px 80px -20px rgba(15, 23, 42, 0.16),
-        0 12px 32px -12px rgba(198, 40, 40, 0.14),
-        inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
-        inset 0 -1px 1px rgba(198, 40, 40, 0.08) !important;
-    }
-    .card-elevated {
-      background: rgba(255, 255, 255, 0.66) !important;
-      backdrop-filter: blur(24px) saturate(190%) !important;
-      -webkit-backdrop-filter: blur(24px) saturate(190%) !important;
-      border: 1px solid rgba(255, 255, 255, 0.82) !important;
-    }
-    .perf-lite .glass-sculpture-orb,
-    .perf-lite .sculpture-torus {
-      animation: none !important;
-      opacity: 0.45;
-    }
-    .perf-lite .glass-window-shell {
-      backdrop-filter: blur(10px) !important;
-      -webkit-backdrop-filter: blur(10px) !important;
-      background: rgba(255, 255, 255, 0.86) !important;
-    }
-
-    /* ==================== CLEAN WHITE-DOMINATED RED & WHITE GRADIENT BLUR BACKDROP ==================== */
-    body {
-      background: linear-gradient(180deg, #FFFFFF 0%, #FFFBFB 52%, #FFFFFF 100%) !important;
-      background-attachment: fixed !important;
-    }
-    .ambient-mesh-bg {
-      background:
-        radial-gradient(ellipse 46% 36% at 8% 6%, rgba(220, 38, 38, 0.12) 0%, rgba(254, 226, 226, 0.22) 38%, rgba(255, 255, 255, 0) 72%),
-        radial-gradient(ellipse 44% 36% at 92% 10%, rgba(198, 40, 40, 0.10) 0%, rgba(254, 242, 242, 0.25) 40%, rgba(255, 255, 255, 0) 74%),
-        radial-gradient(ellipse 50% 34% at 85% 94%, rgba(239, 68, 68, 0.09) 0%, rgba(254, 226, 226, 0.18) 38%, rgba(255, 255, 255, 0) 72%),
+        radial-gradient(ellipse 46% 36% at 6% 6%, rgba(220, 38, 38, 0.22) 0%, rgba(254, 202, 202, 0.24) 38%, rgba(255, 255, 255, 0) 70%),
+        radial-gradient(ellipse 44% 36% at 94% 10%, rgba(198, 40, 40, 0.18) 0%, rgba(254, 226, 226, 0.24) 40%, rgba(255, 255, 255, 0) 72%),
+        radial-gradient(ellipse 50% 34% at 86% 92%, rgba(239, 68, 68, 0.15) 0%, rgba(254, 202, 202, 0.20) 38%, rgba(255, 255, 255, 0) 72%),
+        radial-gradient(ellipse 42% 32% at 12% 88%, rgba(198, 40, 40, 0.12) 0%, rgba(254, 226, 226, 0.18) 38%, rgba(255, 255, 255, 0) 70%),
         #FFFFFF !important;
     }
-    .rw-blur-orb {
-      position: fixed;
-      border-radius: 9999px;
-      pointer-events: none;
-      filter: blur(85px);
-      will-change: transform;
-    }
-    .rw-blur-1 {
-      width: 420px;
-      height: 420px;
-      top: -140px;
-      left: -100px;
-      background: radial-gradient(circle, rgba(220, 38, 38, 0.22) 0%, rgba(254, 202, 202, 0.14) 50%, transparent 75%);
-      animation: orbDriftA 18s ease-in-out infinite;
-    }
-    .rw-blur-2 {
-      width: 460px;
-      height: 460px;
-      top: -120px;
-      right: -130px;
-      background: radial-gradient(circle, rgba(198, 40, 40, 0.18) 0%, rgba(254, 226, 226, 0.16) 52%, transparent 76%);
-      animation: orbDriftB 22s ease-in-out infinite;
-    }
-    .rw-blur-3 {
-      width: 440px;
-      height: 360px;
-      bottom: -150px;
-      left: 35%;
-      background: radial-gradient(circle, rgba(239, 68, 68, 0.14) 0%, rgba(254, 242, 242, 0.18) 50%, transparent 76%);
-      animation: orbDriftA 20s ease-in-out infinite reverse;
-    }
-    .card-elevated {
-      background: rgba(255, 255, 255, 0.80) !important;
-      backdrop-filter: blur(20px) saturate(160%) !important;
-      -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
-      border: 1px solid rgba(226, 232, 240, 0.82) !important;
-      box-shadow: 0 12px 32px -12px rgba(198, 40, 40, 0.08), 0 4px 12px -4px rgba(15, 23, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
-    }
+    /* Crisp 3D Beveled Frosted Glass with GPU-friendly blur (60fps on tablet, laptop & HP kentang) */
     .glass-window-shell {
-      background: rgba(255, 255, 255, 0.78) !important;
-      backdrop-filter: blur(24px) saturate(165%) !important;
-      -webkit-backdrop-filter: blur(24px) saturate(165%) !important;
-      border: 1px solid rgba(254, 202, 202, 0.65) !important;
-    }
-    .perf-lite .rw-blur-orb {
-      display: none !important;
-      animation: none !important;
-    }
-    .perf-lite .ambient-mesh-bg {
-      background:
-        radial-gradient(ellipse 46% 36% at 8% 6%, rgba(220, 38, 38, 0.10) 0%, transparent 65%),
-        radial-gradient(ellipse 44% 36% at 92% 10%, rgba(198, 40, 40, 0.09) 0%, transparent 65%),
-        #FFFFFF !important;
-    }
-
-    /* ==================== CRISP FROSTED GLASS OVER WHITE-DOMINATED RED-WHITE GRADIENT BLUR ==================== */
-    .ambient-mesh-bg {
-      background:
-        radial-gradient(ellipse 48% 38% at 6% 8%, rgba(220, 38, 38, 0.24) 0%, rgba(254, 202, 202, 0.28) 38%, rgba(255, 255, 255, 0) 70%),
-        radial-gradient(ellipse 46% 38% at 94% 12%, rgba(198, 40, 40, 0.20) 0%, rgba(254, 226, 226, 0.28) 40%, rgba(255, 255, 255, 0) 72%),
-        radial-gradient(ellipse 52% 36% at 86% 92%, rgba(239, 68, 68, 0.18) 0%, rgba(254, 202, 202, 0.22) 38%, rgba(255, 255, 255, 0) 72%),
-        radial-gradient(ellipse 44% 34% at 14% 88%, rgba(198, 40, 40, 0.14) 0%, rgba(254, 226, 226, 0.20) 38%, rgba(255, 255, 255, 0) 70%),
-        #FFFFFF !important;
-    }
-    .rw-blur-1 {
-      background: radial-gradient(circle, rgba(220, 38, 38, 0.30) 0%, rgba(254, 202, 202, 0.20) 48%, transparent 74%) !important;
-    }
-    .rw-blur-2 {
-      background: radial-gradient(circle, rgba(198, 40, 40, 0.26) 0%, rgba(254, 202, 202, 0.20) 50%, transparent 75%) !important;
-    }
-    .rw-blur-3 {
-      background: radial-gradient(circle, rgba(239, 68, 68, 0.20) 0%, rgba(254, 226, 226, 0.22) 48%, transparent 74%) !important;
-    }
-    .glass-window-shell {
-      background: rgba(255, 255, 255, 0.56) !important;
-      backdrop-filter: blur(28px) saturate(185%) !important;
-      -webkit-backdrop-filter: blur(28px) saturate(185%) !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.90) !important;
-      box-shadow:
-        0 24px 64px -18px rgba(198, 40, 40, 0.14),
-        0 8px 24px -8px rgba(15, 23, 42, 0.06),
-        inset 0 1.5px 1px rgba(255, 255, 255, 0.98) !important;
-    }
-    .card-elevated {
-      background: rgba(255, 255, 255, 0.62) !important;
-      backdrop-filter: blur(26px) saturate(185%) !important;
-      -webkit-backdrop-filter: blur(26px) saturate(185%) !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.88) !important;
-      box-shadow:
-        0 14px 36px -12px rgba(198, 40, 40, 0.10),
-        0 4px 14px -4px rgba(15, 23, 42, 0.05),
-        inset 0 1.5px 1px rgba(255, 255, 255, 0.96) !important;
-    }
-    header.sticky, .glass-surface {
-      background: rgba(255, 255, 255, 0.58) !important;
-      backdrop-filter: blur(26px) saturate(185%) !important;
-      -webkit-backdrop-filter: blur(26px) saturate(185%) !important;
-      border-bottom: 1.5px solid rgba(255, 255, 255, 0.85) !important;
-    }
-    .perf-lite .card-elevated,
-    .perf-lite .glass-window-shell,
-    .perf-lite header.sticky {
-      backdrop-filter: blur(14px) saturate(150%) !important;
-      -webkit-backdrop-filter: blur(14px) saturate(150%) !important;
-      background: rgba(255, 255, 255, 0.72) !important;
-    }
-
-    /* ==================== 3D BEVELED FROSTED ACRYLIC GLASS FRAME UPGRADE ==================== */
-    .glass-window-shell {
-      position: relative;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.46) 44%, rgba(255, 255, 255, 0.64) 52%, rgba(254, 242, 242, 0.54) 100%) !important;
-      backdrop-filter: blur(30px) saturate(190%) !important;
-      -webkit-backdrop-filter: blur(30px) saturate(190%) !important;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.62) 50%, rgba(254, 242, 242, 0.68) 100%) !important;
+      backdrop-filter: blur(12px) !important;
+      -webkit-backdrop-filter: blur(12px) !important;
       border: 1.5px solid rgba(255, 255, 255, 0.95) !important;
-      outline: 1px solid rgba(198, 40, 40, 0.09);
+      outline: 1px solid rgba(198, 40, 40, 0.08);
       box-shadow:
-        0 36px 76px -18px rgba(15, 23, 42, 0.16),
-        0 18px 38px -12px rgba(198, 40, 40, 0.14),
-        0 4px 10px -2px rgba(15, 23, 42, 0.06),
-        inset 0 2.5px 2px rgba(255, 255, 255, 0.98),
-        inset 2px 0 2px rgba(255, 255, 255, 0.85),
-        inset 0 -3px 7px rgba(198, 40, 40, 0.09),
-        inset -2px 0 5px rgba(15, 23, 42, 0.05) !important;
-    }
-    .card-elevated {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.74) 0%, rgba(255, 255, 255, 0.56) 55%, rgba(255, 250, 250, 0.68) 100%) !important;
-      backdrop-filter: blur(26px) saturate(185%) !important;
-      -webkit-backdrop-filter: blur(26px) saturate(185%) !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.94) !important;
-      outline: 1px solid rgba(198, 40, 40, 0.07);
-      box-shadow:
-        0 22px 48px -16px rgba(15, 23, 42, 0.12),
-        0 10px 24px -10px rgba(198, 40, 40, 0.10),
-        0 2px 6px -1px rgba(15, 23, 42, 0.05),
-        inset 0 2px 1.5px rgba(255, 255, 255, 0.98),
-        inset 1.5px 0 1.5px rgba(255, 255, 255, 0.82),
-        inset 0 -2.5px 5px rgba(198, 40, 40, 0.07),
-        inset -1.5px 0 4px rgba(15, 23, 42, 0.04) !important;
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease !important;
-    }
-    @media (hover: hover) {
-      .card-elevated.spotlight-card:hover {
-        transform: translateY(-4px) scale(1.005);
-        box-shadow:
-          0 30px 60px -16px rgba(15, 23, 42, 0.15),
-          0 14px 32px -10px rgba(198, 40, 40, 0.16),
-          inset 0 2.5px 2px rgba(255, 255, 255, 1),
-          inset 0 -3px 6px rgba(198, 40, 40, 0.10) !important;
-      }
-    }
-    .skd-clock-card {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.72) 0%, rgba(254, 242, 242, 0.56) 52%, rgba(255, 255, 255, 0.76) 100%) !important;
-      backdrop-filter: blur(26px) saturate(190%) !important;
-      -webkit-backdrop-filter: blur(26px) saturate(190%) !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.94) !important;
-      outline: 1px solid rgba(198, 40, 40, 0.09);
-      box-shadow:
-        0 20px 44px -14px rgba(198, 40, 40, 0.13),
-        0 4px 12px -4px rgba(15, 23, 42, 0.06),
+        0 24px 52px -16px rgba(15, 23, 42, 0.14),
+        0 10px 24px -10px rgba(198, 40, 40, 0.12),
         inset 0 2px 1.5px rgba(255, 255, 255, 0.98),
         inset 0 -2.5px 5px rgba(198, 40, 40, 0.08) !important;
     }
-    header.sticky, .glass-surface {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.58) 100%) !important;
-      backdrop-filter: blur(28px) saturate(190%) !important;
-      -webkit-backdrop-filter: blur(28px) saturate(190%) !important;
-      border-bottom: 1.5px solid rgba(255, 255, 255, 0.92) !important;
+    .card-elevated {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.80) 0%, rgba(255, 255, 255, 0.68) 55%, rgba(255, 250, 250, 0.76) 100%) !important;
+      backdrop-filter: blur(10px) !important;
+      -webkit-backdrop-filter: blur(10px) !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.94) !important;
+      outline: 1px solid rgba(198, 40, 40, 0.07);
       box-shadow:
-        0 10px 30px -12px rgba(15, 23, 42, 0.09),
-        inset 0 -1.5px 2px rgba(198, 40, 40, 0.06) !important;
+        0 16px 36px -14px rgba(15, 23, 42, 0.11),
+        0 6px 16px -8px rgba(198, 40, 40, 0.09),
+        inset 0 2px 1.5px rgba(255, 255, 255, 0.98),
+        inset 0 -2px 4px rgba(198, 40, 40, 0.06) !important;
+      contain: layout style;
     }
-
-    /* ==================== FINAL UNIVERSAL DEVICE & LOW-SPEC ("DEVICE KENTANG") GUARANTEE ==================== */
-    .perf-lite .rw-blur-orb,
-    .perf-lite .mesh-blob {
-      display: none !important;
-      animation: none !important;
+    .skd-clock-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.78) 0%, rgba(254, 242, 242, 0.66) 55%, rgba(255, 255, 255, 0.82) 100%) !important;
+      backdrop-filter: blur(10px) !important;
+      -webkit-backdrop-filter: blur(10px) !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.94) !important;
+      outline: 1px solid rgba(198, 40, 40, 0.08);
+      box-shadow:
+        0 16px 36px -14px rgba(198, 40, 40, 0.11),
+        inset 0 2px 1.5px rgba(255, 255, 255, 0.98),
+        inset 0 -2px 4px rgba(198, 40, 40, 0.07) !important;
+      contain: layout style;
     }
-    .perf-lite .glass-window-shell {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(254, 242, 242, 0.78) 100%) !important;
-      backdrop-filter: blur(8px) !important;
-      -webkit-backdrop-filter: blur(8px) !important;
-      box-shadow: 0 14px 28px -12px rgba(15, 23, 42, 0.14), inset 0 1.5px 1px rgba(255, 255, 255, 0.96) !important;
+    header.sticky, .glass-surface {
+      background: rgba(255, 255, 255, 0.82) !important;
+      backdrop-filter: blur(10px) !important;
+      -webkit-backdrop-filter: blur(10px) !important;
+      border-bottom: 1.5px solid rgba(255, 255, 255, 0.92) !important;
+      box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.08) !important;
     }
+    /* GPU-composited scroll progress beam (no layout reflow) */
+    #top-scroll-beam {
+      width: 100% !important;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.12s linear !important;
+      will-change: transform;
+    }
+    /* Remove nested backdrop-filter inside already-blurred glass containers */
+    .card-elevated .backdrop-blur-md,
+    .glass-window-shell .backdrop-blur-md,
+    .skd-clock-card .backdrop-blur-md {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+    /* Extra-lightweight mode on low-spec / mobile devices */
+    .perf-lite .glass-window-shell,
     .perf-lite .card-elevated,
-    .perf-lite .skd-clock-card {
-      background: rgba(255, 255, 255, 0.86) !important;
-      backdrop-filter: blur(8px) !important;
-      -webkit-backdrop-filter: blur(8px) !important;
-      box-shadow: 0 10px 22px -10px rgba(15, 23, 42, 0.11), inset 0 1.5px 1px rgba(255, 255, 255, 0.95) !important;
-    }
-    .perf-lite header.sticky,
-    .perf-lite .glass-surface {
-      background: rgba(255, 255, 255, 0.90) !important;
-      backdrop-filter: blur(8px) !important;
-      -webkit-backdrop-filter: blur(8px) !important;
-      box-shadow: 0 4px 12px -6px rgba(15, 23, 42, 0.08) !important;
+    .perf-lite .skd-clock-card,
+    .perf-lite header.sticky {
+      backdrop-filter: blur(6px) !important;
+      -webkit-backdrop-filter: blur(6px) !important;
+      background: rgba(255, 255, 255, 0.88) !important;
     }
     .perf-lite .animate-ping,
+    .perf-lite .animate-pulse,
     .perf-lite .motion-float,
     .perf-lite .logo-ring-pulse {
       animation: none !important;
     }
     @media (max-width: 768px) {
-      .rw-blur-orb {
-        display: none !important;
-      }
       .glass-window-shell,
       .card-elevated,
       .skd-clock-card,
       header.sticky {
-        backdrop-filter: blur(8px) !important;
-        -webkit-backdrop-filter: blur(8px) !important;
+        backdrop-filter: blur(6px) !important;
+        -webkit-backdrop-filter: blur(6px) !important;
       }
     }
   </style>
@@ -872,12 +597,8 @@
   <!-- Luminous Top Scroll / Progress Beam -->
   <div id="top-scroll-beam"></div>
 
-  <!-- Clean White-Dominated Red & White Gradient Blur Backdrop -->
-  <div class="ambient-mesh-bg">
-    <div class="rw-blur-orb rw-blur-1"></div>
-    <div class="rw-blur-orb rw-blur-2"></div>
-    <div class="rw-blur-orb rw-blur-3"></div>
-  </div>
+  <!-- Zero-Lag Static GPU Red & White Gradient Blur Backdrop -->
+  <div class="ambient-mesh-bg"></div>
 
   <!-- Celebratory Confetti Layer -->
   <div id="confetti-layer" class="hidden"></div>
@@ -1212,7 +933,7 @@
               <span class="hidden sm:inline text-slate-300">&bull;</span>
               <span id="skd-live-now-clock" class="inline-flex items-center gap-1.5 text-slate-600 tabular-nums">
                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                <span>Memuat waktu...</span>
+                <span id="skd-live-now-text">Memuat waktu...</span>
               </span>
             </div>
           </div>
@@ -2042,13 +1763,13 @@
       const pad2 = n => String(n).padStart(2, '0');
 
       // Update live WIB / WITA clock indicator so users verify real-time accuracy
-      const elNow = document.getElementById('skd-live-now-clock');
-      if (elNow) {
+      const elNowText = document.getElementById('skd-live-now-text');
+      if (elNowText) {
         const wib = new Date(nowMs + WIB_OFFSET_MS);
         const wita = new Date(nowMs + WITA_OFFSET_MS);
         const wibStr = `${pad2(wib.getUTCHours())}:${pad2(wib.getUTCMinutes())}:${pad2(wib.getUTCSeconds())} WIB`;
         const witaStr = `${pad2(wita.getUTCHours())}:${pad2(wita.getUTCMinutes())} WITA`;
-        elNow.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span><span>${wibStr} &bull; ${witaStr}</span>`;
+        elNowText.textContent = `${wibStr} • ${witaStr}`;
       }
 
       const elHead = document.getElementById('doomsday-headline');
@@ -3094,33 +2815,29 @@
 
 
 
-      // Creative Motion: Luminous Top Scroll / Exam Progress Beam
+      // Zero-Lag GPU Top Scroll / Exam Progress Beam (rAF + transform: scaleX)
       const topBeam = document.getElementById('top-scroll-beam');
+      let beamScheduled = false;
       const updateTopBeam = () => {
+        beamScheduled = false;
         if (!topBeam) return;
         if (state.currentView === 'exam') {
           const prog = getActiveProgress();
           const answered = Object.keys(prog.answers || {}).length;
-          topBeam.style.width = `${Math.min(100, Math.round((answered / 110) * 100))}%`;
+          topBeam.style.transform = `scaleX(${Math.min(1, answered / 110).toFixed(3)})`;
           return;
         }
         const docH = document.documentElement.scrollHeight - window.innerHeight;
-        const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
-        topBeam.style.width = `${pct.toFixed(1)}%`;
+        const ratio = docH > 0 ? Math.min(1, Math.max(0, window.scrollY / docH)) : 0;
+        topBeam.style.transform = `scaleX(${ratio.toFixed(3)})`;
       };
-      window.addEventListener('scroll', updateTopBeam, { passive: true });
+      window.addEventListener('scroll', () => {
+        if (!beamScheduled) {
+          beamScheduled = true;
+          requestAnimationFrame(updateTopBeam);
+        }
+      }, { passive: true });
       updateTopBeam();
-
-      // Creative Motion: Pointer Spotlight Hover Glow (desktop/high-end only; auto-skipped on .perf-lite)
-      if (!document.documentElement.classList.contains('perf-lite')) {
-        document.addEventListener('pointermove', (e) => {
-          const card = e.target.closest && e.target.closest('.spotlight-card');
-          if (!card) return;
-          const rect = card.getBoundingClientRect();
-          card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-          card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-        }, { passive: true });
-      }
 
       // Subtle 3D Parallax Tilt on Login Illustration Card
       const tiltCard = document.getElementById('login-tilt-card');
